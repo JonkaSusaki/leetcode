@@ -1,0 +1,14 @@
+/home/joao/estudos/leetcode/cs/bin/Debug/net8.0/cs
+/home/joao/estudos/leetcode/cs/bin/Debug/net8.0/cs.deps.json
+/home/joao/estudos/leetcode/cs/bin/Debug/net8.0/cs.runtimeconfig.json
+/home/joao/estudos/leetcode/cs/bin/Debug/net8.0/cs.dll
+/home/joao/estudos/leetcode/cs/bin/Debug/net8.0/cs.pdb
+/home/joao/estudos/leetcode/cs/obj/Debug/net8.0/cs.GeneratedMSBuildEditorConfig.editorconfig
+/home/joao/estudos/leetcode/cs/obj/Debug/net8.0/cs.AssemblyInfoInputs.cache
+/home/joao/estudos/leetcode/cs/obj/Debug/net8.0/cs.AssemblyInfo.cs
+/home/joao/estudos/leetcode/cs/obj/Debug/net8.0/cs.csproj.CoreCompileInputs.cache
+/home/joao/estudos/leetcode/cs/obj/Debug/net8.0/cs.dll
+/home/joao/estudos/leetcode/cs/obj/Debug/net8.0/refint/cs.dll
+/home/joao/estudos/leetcode/cs/obj/Debug/net8.0/cs.pdb
+/home/joao/estudos/leetcode/cs/obj/Debug/net8.0/cs.genruntimeconfig.cache
+/home/joao/estudos/leetcode/cs/obj/Debug/net8.0/ref/cs.dll
